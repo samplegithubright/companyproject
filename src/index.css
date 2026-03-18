@@ -7,3 +7,25 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* Smooth movement */
+.image-move {
+  transform: translateY(0%);
+  transition: transform 1s ease;
+}
+
+/* Move image on hover */
+.group:hover .image-move {
+  transform: translateY(-20%);
+}
+
+/* Overlay effect */
+.overlay {
+  background: rgba(0, 0, 0, 0.2);
+  transition: background 0.4s ease;
+}
+
+/* Darker on hover but still visible */
+.group:hover .overlay {
+  background: rgba(0, 0, 0, 0.45);
+}
