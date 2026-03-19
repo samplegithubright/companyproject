@@ -118,19 +118,43 @@ const features = [
 
 
 
-
-
-
-
-
-
-
-
-
-
 export default function ServicesPage() {
   return (
-    <div className="w-full bg-[#0a1f44] text-white">
+    <div className="w-full bg-[#0a1f44] text-white pt-20">
+
+
+{/* PAGE HEADING */}
+<section className="text-center px-6 md:px-12 pt-6 pb-10">
+  
+  <h1 className="text-3xl md:text-5xl font-bold mb-4 leading-tight">
+    Our <span className="text-[#d7ac38]">Services</span>
+  </h1>
+
+  <p className="text-gray-300 max-w-2xl mx-auto text-sm md:text-base">
+    We offer a wide range of digital solutions including web development,
+    UI/UX design, and business-focused services to help your brand grow.
+  </p>
+
+  {/* GOLD LINE */}
+  <div className="w-20 h-1 bg-[#d7ac38] mx-auto mt-6 rounded-full"></div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
       {/* HERO CARDS (SEPARATE) */}
      <section className="p-6 md:p-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
   {services.map((item, i) => (

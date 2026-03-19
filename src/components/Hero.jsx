@@ -2,7 +2,7 @@ import React from "react";
 
 const HeroVideo = () => {
   return (
-    <section className="relative h-screen flex items-center justify-center text-white">
+    <section className="relative h-screen flex items-center justify-center text-white pt-20">
 
       {/* Background Video (Fix #1) */}
       <video

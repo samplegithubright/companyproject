@@ -48,7 +48,7 @@ export default function AboutPage() {
   const [openIndex, setOpenIndex] = useState(null);
 
   return (
-    <div className="min-h-screen text-white" style={{ backgroundColor: "#0a1f44" }}>
+    <div className="min-h-screen text-white pt-18" style={{ backgroundColor: "#0a1f44" }}>
       {/* Golden Top Strip */}
       <div className="h-2 w-full" style={{ background: "linear-gradient(90deg, #d7ac38, #d5ac73)" }} />
 

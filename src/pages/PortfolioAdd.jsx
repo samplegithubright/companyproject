@@ -23,19 +23,36 @@ const images = [
 
 const MovingImageCards = () => {
   return (
-    <div className="w-full min-h-screen bg-[#0a1f44] py-10 px-4">
+    <div className="w-full min-h-screen bg-[#0a1f44] py-10 px-4 pt-24">
       
-      {/* Grid Layout */}
-      <div className="grid gap-6 
-        grid-cols-1 
-        sm:grid-cols-2 
-        md:grid-cols-3 
-        lg:grid-cols-4">
+      {/* 🔥 Heading Section */}
+      <div className="text-center mb-10 max-w-3xl mx-auto">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white">
+          Our <span className="text-[#d7ac38]">Gallery</span>
+        </h1>
+        <p className="text-gray-300 mt-3 text-sm sm:text-base">
+          Explore our latest work and creative designs crafted with precision and innovation.
+        </p>
 
+        {/* Golden underline */}
+        <div className="w-20 h-1 bg-[#d7ac38] mx-auto mt-4 rounded-full"></div>
+      </div>
+
+      {/* 📸 Grid Layout */}
+      <div
+        className="
+          grid gap-5 sm:gap-6 md:gap-7
+          grid-cols-1 
+          sm:grid-cols-2 
+          md:grid-cols-3 
+          lg:grid-cols-4
+        "
+      >
         {images.map((img, index) => (
           <div
             key={index}
-            className="relative overflow-hidden rounded-2xl shadow-lg h-60 group border border-[#d7ac38]"
+            className="relative overflow-hidden rounded-2xl shadow-lg 
+            h-52 sm:h-56 md:h-60 group border border-[#d7ac38]"
           >
             {/* Moving Image */}
             <img
@@ -52,18 +69,14 @@ const MovingImageCards = () => {
 
             {/* Content */}
             <div className="absolute bottom-4 left-4 text-[#d7ac38]">
-              <h2 className="text-lg font-semibold">
+              <h2 className="text-sm sm:text-base md:text-lg font-semibold">
                 Image {index + 1}
               </h2>
             </div>
           </div>
         ))}
       </div>
-
-      {/* Animation Style */}
-      
     </div>
   );
 };
-
 export default MovingImageCards;

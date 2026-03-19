@@ -6,7 +6,7 @@ const Header = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="backdrop-blur-lg bg-black/40 border-b border-white/10 text-white sticky top-0 z-50 shadow-lg">
+    <header className="fixed top-0 left-0 w-full backdrop-blur-lg bg-black/40 border-b border-white/10 text-white z-50 shadow-lg">
 
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 

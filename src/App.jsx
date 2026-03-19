@@ -5,7 +5,10 @@ import Home from "./components/Home";
 import About from "./components/About";
 import ContactAdd from "./pages/ContactAdd";
 import ServiceAdd from "./pages/ServiceAdd";
-import PortfolioAdd from "./pages/PortfolioAdd"
+import PortfolioAdd from "./pages/PortfolioAdd";
+
+
+
 function App() {
   
 
